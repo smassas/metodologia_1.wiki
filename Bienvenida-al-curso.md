@@ -32,7 +32,7 @@ Desarrollar capacidades para elaborar y analizar diseños de investigación soci
 >  1. Introducción a la programación y razonamiento lógico. <br>
 >  2. Operación de base de datos. <br>
 >  3. Análisis, funciones y loops. <br>
->  4. Visualización de datos <br>
+>  4. Visualización de datos. <br>
 >  5. Interacciones con otros softwares. 
 
 # Evaluaciones
