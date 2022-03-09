@@ -29,9 +29,9 @@ Desarrollar capacidades para elaborar y analizar diseños de investigación soci
 
 # Los talleres estarán centrados particularmente en:
 
->  1. Introducción a la programación en R. <br>
->  2. Operación de base de datos en R. <br>
->  3. Análisis, funciones y loops en R. <br>
+>  1. Introducción a la programación y razonamiento lógico. <br>
+>  2. Operación de base de datos. <br>
+>  3. Análisis, funciones y loops. <br>
 >  4. Visualización de datos <br>
 >  5. Interacciones de R. 
 
