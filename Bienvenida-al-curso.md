@@ -33,7 +33,7 @@ Desarrollar capacidades para elaborar y analizar diseños de investigación soci
 >  2. Operación de base de datos. <br>
 >  3. Análisis, funciones y loops. <br>
 >  4. Visualización de datos <br>
->  5. Interacciones de R. 
+>  5. Interacciones con otros softwares. 
 
 # Evaluaciones
 
